@@ -1,8 +1,12 @@
-
-# Playwright
 node_modules/
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# auth（含個人 cookie，勿上傳）
+auth.json
+
+# 書籍內容
+tests/sections/
