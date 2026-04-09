@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="urn:uuid:ab5dee7e-45f5-4465-969d-8771e5f0073c"/>
+  </head>
+  <docTitle><text>誘因設計</text></docTitle>
+  <navMap>
+    <navPoint id="nav_Section0001" playOrder="1">
+      <navLabel><text>Section 1</text></navLabel>
+      <content src="Text/Section0001.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0002" playOrder="2">
+      <navLabel><text>Section 2</text></navLabel>
+      <content src="Text/Section0002.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0003" playOrder="3">
+      <navLabel><text>Section 3</text></navLabel>
+      <content src="Text/Section0003.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0004" playOrder="4">
+      <navLabel><text>Section 4</text></navLabel>
+      <content src="Text/Section0004.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0005" playOrder="5">
+      <navLabel><text>導論　想改變行為，必須設計出有效的誘因</text></navLabel>
+      <content src="Text/Section0005.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0006" playOrder="6">
+      <navLabel><text>Part 1　正確的訊號，是促使人們行動的誘因</text></navLabel>
+      <content src="Text/Section0006.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0007" playOrder="7">
+      <navLabel><text>Section 7</text></navLabel>
+      <content src="Text/Section0007.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0008" playOrder="8">
+      <navLabel><text>第１章　我們樂於用自我訊號傳達個人特質</text></navLabel>
+      <content src="Text/Section0008.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0009" playOrder="9">
+      <navLabel><text>第２章　挖掘消費者認同的社會訊號，打造購買誘因</text></navLabel>
+      <content src="Text/Section0009.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0010" playOrder="10">
+      <navLabel><text>第３章　拆解自我訊號與社會訊號，設計動人的誘因</text></navLabel>
+      <content src="Text/Section0010.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0011" playOrder="11">
+      <navLabel><text>Part 2　錯誤的訊號，會造成誘因失效</text></navLabel>
+      <content src="Text/Section0011.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0012" playOrder="12">
+      <navLabel><text>Section 12</text></navLabel>
+      <content src="Text/Section0012.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0013" playOrder="13">
+      <navLabel><text>第４章　數量取向 vs. 品質至上</text></navLabel>
+      <content src="Text/Section0013.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0014" playOrder="14">
+      <navLabel><text>第５章　鼓勵創新 vs. 迴避風險</text></navLabel>
+      <content src="Text/Section0014.xhtml"/>
+    </navPoint>
+    <navPoint id="nav_Section0015" playOrder="15">
+      <navLabel><text>第６章　長期目標 vs. 短期目標</text></navLabel>
+      <content src="Text/Section0015.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>

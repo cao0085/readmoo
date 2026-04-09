@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" version="3.0">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:title>誘因設計</dc:title>
+    <dc:creator>尤里．葛尼奇</dc:creator>
+    <dc:language>zh-TW</dc:language>
+    <dc:identifier id="BookId">urn:uuid:ab5dee7e-45f5-4465-969d-8771e5f0073c</dc:identifier>
+    <meta property="dcterms:modified">2023-10-24T00:00:00Z</meta>
+  </metadata>
+  <manifest>
+    <item id="Section0001" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0006" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0007" href="Text/Section0007.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0008" href="Text/Section0008.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0009" href="Text/Section0009.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0010" href="Text/Section0010.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0011" href="Text/Section0011.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0012" href="Text/Section0012.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0013" href="Text/Section0013.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0014" href="Text/Section0014.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0015" href="Text/Section0015.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Titlepage_css" href="Styles/Titlepage.css" media-type="text/css"/>
+    <item id="Copyrightpage_css" href="Styles/Copyrightpage.css" media-type="text/css"/>
+    <item id="Style_css" href="Styles/Style.css" media-type="text/css"/>
+    <item id="sgc-nav_css" href="Styles/sgc-nav.css" media-type="text/css"/>
+    <item id="Titlepage_jpg" href="Images/Titlepage.jpg" media-type="image/jpeg"/>
+    <item id="p007_jpg" href="Images/p007.jpg" media-type="image/jpeg"/>
+    <item id="p008_jpg" href="Images/p008.jpg" media-type="image/jpeg"/>
+    <item id="dot_png" href="Images/dot.png" media-type="image/png"/>
+    <item id="p011_jpg" href="Images/p011.jpg" media-type="image/jpeg"/>
+    <item id="p012_jpg" href="Images/p012.jpg" media-type="image/jpeg"/>
+    <item id="p013_jpg" href="Images/p013.jpg" media-type="image/jpeg"/>
+    <item id="p021_jpg" href="Images/p021.jpg" media-type="image/jpeg"/>
+    <item id="p026_jpg" href="Images/p026.jpg" media-type="image/jpeg"/>
+    <item id="p028_jpg" href="Images/p028.jpg" media-type="image/jpeg"/>
+    <item id="point_png" href="Images/point.png" media-type="image/png"/>
+    <item id="p033_jpg" href="Images/p033.jpg" media-type="image/jpeg"/>
+    <item id="p035_jpg" href="Images/p035.jpg" media-type="image/jpeg"/>
+    <item id="p037_jpg" href="Images/p037.jpg" media-type="image/jpeg"/>
+    <item id="p042_jpg" href="Images/p042.jpg" media-type="image/jpeg"/>
+    <item id="p047_jpg" href="Images/p047.jpg" media-type="image/jpeg"/>
+    <item id="p051_jpg" href="Images/p051.jpg" media-type="image/jpeg"/>
+    <item id="p054_jpg" href="Images/p054.jpg" media-type="image/jpeg"/>
+    <item id="p062_jpg" href="Images/p062.jpg" media-type="image/jpeg"/>
+    <item id="p069_jpg" href="Images/p069.jpg" media-type="image/jpeg"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="Section0001"/>
+    <itemref idref="Section0002"/>
+    <itemref idref="Section0003"/>
+    <itemref idref="Section0004"/>
+    <itemref idref="Section0005"/>
+    <itemref idref="Section0006"/>
+    <itemref idref="Section0007"/>
+    <itemref idref="Section0008"/>
+    <itemref idref="Section0009"/>
+    <itemref idref="Section0010"/>
+    <itemref idref="Section0011"/>
+    <itemref idref="Section0012"/>
+    <itemref idref="Section0013"/>
+    <itemref idref="Section0014"/>
+    <itemref idref="Section0015"/>
+  </spine>
+</package>
